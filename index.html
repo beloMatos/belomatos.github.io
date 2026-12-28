@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Belo Matos | Football data analyst</title>
+<meta name="description" content="Belo Matos, football data analyst. Projects with event, tracking and GPS data, experience and contact.">
+<meta property="og:title" content="Belo Matos, football data analyst">
+<meta property="og:description" content="Projects with event, tracking and GPS data.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23bb2633'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;--bg:#fafafa;--ink:#2e2e2e;--soft:#555;--line:#e7dcc5;--chip:#f3efe7;--red:#b2101f;--fill:#bb2633;--gold:#c6a664}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:#fafafa}
+body{margin:0 auto;max-width:1000px;padding:0 max(5vw,20px);color:var(--ink);font:17px/1.55 "Source Sans 3","Source Sans Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Jost,"Century Gothic",Futura,sans-serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+p,dl,dd{margin:0}p{max-width:66ch;color:var(--soft)}a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/brands.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/solid.min.css">
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:0 4px;margin:0 calc(50% - 50vw);padding:15px calc(50vw - 50%) 0;min-height:67px;background:linear-gradient(#bb2633 0 10px,#c6a664 10px 15px,#fafafa 15px);border-bottom:1px solid var(--line)}
+nav a{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;color:var(--soft);font-size:16px;white-space:nowrap}
+nav a:not(.me){position:relative;min-height:38px;padding:0 16px;border-radius:99px;transition:background-color .15s,color .15s}nav a:not(.me)::before{content:"";position:absolute;inset:-6px 0}
+nav a:last-child{margin-right:-16px}
+@media(hover:hover){nav a:not(.me):hover{background:var(--fill);color:#fff}}nav a:not(.me):active,nav a:not(.me):focus-visible{background:var(--fill);color:#fff}
+nav .me{transition:opacity .2s,visibility .2s;margin-right:auto;font:700 21px/1 Jost,"Century Gothic",sans-serif;color:var(--red)}
+nav.at-top .me{opacity:0;visibility:hidden}
+.top{display:grid;gap:36px 64px;align-items:center;padding:clamp(16px,3vw,36px) 0 clamp(44px,6vw,76px)}
+h1{color:var(--red);font-size:clamp(50px,8vw,76px);line-height:1}
+.top .role{font:600 21px/1.3 Jost,"Century Gothic",sans-serif;color:var(--ink);margin-top:12px}
+.top .say{margin-top:12px;font-size:19px}.top svg{display:block;width:100%;height:auto}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btns>a,.btns>span{display:inline-flex;align-items:center;min-height:44px;border-radius:99px;padding:0 20px;font-weight:600;font-size:16px;text-decoration:none;border:1px dashed var(--gold);color:var(--soft)}
+.btns>.go{background:var(--fill);border:1px solid var(--fill);color:#fff}.btns>span:has(a){border:1px solid var(--red);padding:0}.btns i{font-size:20px;margin-right:9px}.links i{font-size:20px;color:var(--red);margin-right:9px;vertical-align:-1px}.btns span a{display:inline-flex;align-items:center;min-height:42px;padding:0 20px;text-decoration:none;color:var(--red)}
+@media(min-width:680px){.top{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}}
+@media(max-width:520px){.btns{gap:8px;flex-wrap:nowrap}.btns>a,.btns>span{font-size:15px}.btns>a,.btns span a{padding:0 12px!important}.btns i{font-size:18px!important;margin-right:6px!important}nav{gap:0}nav a:not(.me){font-size:14.5px;padding:0 6px}nav a:last-child{margin-right:-6px}nav .me{font-size:17px}}@media(max-width:380px){nav a[href="#skills"]{display:none}}
+</style>
+<nav aria-label="Main"><a class="me" href="#top">Belo Matos</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header id="top">
+<div class="top">
+<div><h1>Belo Matos</h1><p class="role">Football data analyst</p>
+<p class="say">I turn event, tracking and GPS data into clear answers for coaches. Currently at FC Midtjylland, in Denmark.</p>
+<div class="btns"><a class="go" href="#projects">Projects</a><span data-link="linkedin" data-label="LinkedIn">LinkedIn soon</span><span data-link="github" data-label="GitHub">GitHub soon</span></div></div>
+<svg viewBox="-4 -28 688 372" fill="none" stroke="currentColor" stroke-width="2" role="img" aria-label="Line drawing of a corner kick curling into the penalty area">
+<g stroke="var(--gold)"><path d="M0 340V0H680V340M138 0V165H542V0M248 0V55H432V0M267 165A91.5 91.5 0 0 0 413 165M0 14A14 14 0 0 0 14 0M666 0A14 14 0 0 0 680 14M303 0V-24H377V0"/></g>
+<g stroke-width="2.5" stroke-linecap="round"><path d="M330 250C350 190 380 130 396 84"/><path d="M262 262C270 200 296 146 318 106"/><path d="M430 270C390 220 300 190 236 116"/></g>
+<g fill="var(--bg)" stroke-width="2.5"><circle cx="340" cy="16" r="10"/><circle cx="366" cy="70" r="10"/><circle cx="290" cy="74" r="10"/><circle cx="228" cy="82" r="10"/></g>
+<g fill="currentColor" stroke="none"><circle cx="398" cy="78" r="11"/><circle cx="321" cy="100" r="11"/><circle cx="230" cy="110" r="11"/><circle cx="668" cy="24" r="11"/></g>
+<path d="M672 6C600 84 490 96 416 56" stroke="var(--red)" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round"/><circle cx="410" cy="52" r="8" fill="var(--red)" stroke="none"/>
+</svg>
+</div></header>
+
+<style>
+section,footer{display:grid;gap:14px 64px;border-top:3px solid var(--gold);padding:28px 0 clamp(48px,6vw,80px)}
+h2{color:var(--red);font-size:clamp(28px,3.4vw,34px)}.side p{margin-top:10px;font-size:16px}
+.lede{font-size:21px;line-height:1.45;color:var(--ink);margin-bottom:14px}
+article{padding:28px 0;border-bottom:1px solid var(--line)}article:last-child{border:0;padding-bottom:0}
+.row{display:flex;gap:16px;align-items:center;justify-content:space-between}
+h3{font-size:22px;font-weight:600}.big h3{font-size:27px;font-weight:700}
+.when{flex:none;font-size:16px;font-weight:600;color:var(--red)}
+article p{margin-top:4px}article .from{font-weight:600;font-size:16px;color:var(--red)}
+.time{list-style:none;margin:16px 0 0;padding:0}
+.time>li{position:relative;padding:0 0 34px 52px}.time>li:last-child{padding-bottom:0}
+.time>li::before{content:"";position:absolute;left:17px;top:18px;bottom:-18px;width:2px;background:#d8c398}.time>li:last-child::before{display:none}
+.node{position:absolute;left:0;top:-3px;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--fill);background:var(--bg);color:var(--fill);font-size:15px;box-shadow:0 0 0 5px var(--bg)}.w .node{background:var(--fill);color:#fff}
+.date b{font-weight:600}
+.what p{margin-top:2px}.what p.from{font-weight:600;font-size:16px;color:var(--red)}.what .from+p{margin-top:6px}.what p{color:var(--ink)}.what .tools{font-size:16px;color:#80611c;font-weight:600}
+@media(max-width:699px){.what h3{margin-top:4px}}
+@media(min-width:700px){.time>li{display:grid;grid-template-columns:180px minmax(0,1fr);column-gap:84px;padding-left:0}.time>li::before{left:213px}.node{left:196px}}
+footer{display:block;text-align:center;padding:clamp(48px,7vw,88px) 0 clamp(56px,8vw,104px)}
+footer p{margin:0 auto}footer .kick{font-weight:600;color:var(--red)}footer h2{color:var(--ink);font-size:clamp(32px,5vw,48px);margin-top:10px}
+footer .say2{font-size:19px;max-width:54ch;margin-top:20px}footer .btns{justify-content:center;margin-top:32px}
+.btns .main a{background:var(--fill);color:#fff;border-radius:99px}footer .addr{margin-top:20px;font-size:16px;user-select:all}
+.more-btn{display:none;font:inherit;font-size:16px;font-weight:600;color:var(--red);background:none;border:0;padding:0;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.more-btn:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+@media(max-width:560px){.more-btn{display:block}article:not(.open) .how{display:none}.more-btn+.chips{margin-top:6px}}
+.rest{margin:34px 0 0;font-size:20px;color:var(--red)}.rest+.grid{margin-top:14px}
+.grid{display:grid;gap:20px}@media(min-width:700px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+article.mini,article.mini.last,article.mini:first-child,article.mini:last-child{border:1px solid var(--line);border-top:3px solid var(--gold);padding:18px 20px 20px}
+.wide{grid-column:1/-1}.mini h3{font-size:20px}.mini .story{margin-top:8px}.mini .story div{display:block;padding:3px 0}.mini .story div:first-child dt{display:none}
+.mini .more-btn{display:block}.mini:not(.open) .how{display:none}.mini .more-btn+.chips{margin-top:4px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 14px}
+.pills button{font:inherit;font-size:16px;font-weight:600;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #d8c398;background:none;color:var(--ink);cursor:pointer}
+.pills button:hover{border-color:var(--red);color:var(--red)}.pills button[aria-pressed=true]{background:var(--fill);border-color:var(--fill);color:#fff}
+.pills button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+article[hidden]{display:none}article.last{border:0}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+.pic{display:grid;gap:20px 40px}.pic .shot{order:-1}
+@media(min-width:700px){.pic{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.pic .shot{order:0}.pic .story div{grid-template-columns:5em minmax(0,1fr)}}
+.story{margin-top:12px}.story div,.skills>div,.links div{display:grid;grid-template-columns:6em minmax(0,1fr);gap:4px 16px;padding:5px 0}
+dt{font-weight:600}.story dd,.links dd{color:var(--soft);max-width:62ch;overflow-wrap:break-word}.story dd[data-result].set{color:var(--ink);font-weight:600}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0}
+.chips li{background:none;border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:15px;color:var(--ink)}
+.skills>div{padding:12px 0;border-bottom:1px solid var(--line);grid-template-columns:8em minmax(0,1fr)}.skills>div:last-child{border:0}.skills .chips{margin:0}
+.chips .key{background:var(--line);border-color:var(--gold);font-weight:600}
+.files{display:flex;flex-wrap:wrap;gap:10px}.files:has(a){margin-top:18px}
+.code{flex:none;font-size:15px;font-weight:600;border:1px dashed var(--gold);border-radius:99px;padding:4px 14px;color:var(--soft)}
+.code:has(a){border:0;padding:0}.code a{display:inline-flex;align-items:center;min-height:44px;background:var(--fill);border-radius:99px;padding:0 20px;color:#fff;text-decoration:none}
+.files .code a{background:none;border:1px solid var(--ink);border-radius:0;color:var(--ink);padding:0 12px;min-height:32px;font-size:14px;position:relative}.files .code a::before{content:"";position:absolute;inset:-6px -3px}.files .code a:hover{background:var(--ink);color:#fff}
+.code a::after{content:"\2197";margin-left:7px;color:var(--red)}.files .report a::after{color:var(--gold)}.files .code a:hover::after{color:#fff}.go:hover{background:var(--red)}
+.more{margin-top:12px}.skills dd{color:var(--soft)}.links div{border-bottom:1px solid var(--line);padding:12px 0}.links div:last-child{border:0}.links div:first-child{padding-top:4px}
+article:first-child{padding-top:10px}.skills>div:first-child{padding-top:4px}
+@media(max-width:560px){.row:has(.when){display:block}.when{display:block;margin-top:2px}.story div,.skills>div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section id="about"><div class="side"><h2>About</h2></div><div class="items">
+<h3>From business data to football</h3>
+<p style="margin-top:10px">I started as a data analyst at Lipor, building reports, extracting data and building models. In 2026 I moved into football, first with Kifisia and now with FC Midtjylland.</p>
+<p style="margin-top:14px">I enjoy the whole path from raw data to a decision: building the pipeline, modelling the game and presenting the answer in an app or report that coaches can use. I am now going deeper into machine learning and tactical analysis.</p>
+</div></section>
+
+<section id="projects"><div class="side"><h2>Projects</h2><p>University and course work. Each one answers a question.</p></div><div class="items">
+<div class="pills" role="group" aria-label="Filter projects by topic"><button type="button" data-topic="all" aria-pressed="true">All</button><button type="button" data-topic="football" aria-pressed="false">Football</button><button type="button" data-topic="ml" aria-pressed="false">Machine learning</button><button type="button" data-topic="forecasting" aria-pressed="false">Forecasting</button><button type="button" data-topic="apps" aria-pressed="false">Data apps</button></div>
+<article class="big" data-topics="football apps" data-image="gps" data-alt="Turning raw GPS data into insights"><div class="txt"><div class="row"><h3>Turning raw GPS data into insights</h3></div><p class="from">Master’s final group project, UCAM</p>
+<dl class="story"><div><dt>Question</dt><dd>How can raw GPS files show both how hard a team worked and how it was organised on the pitch?</dd></div><div class="how"><dt>Approach</dt><dd>We built a Streamlit app that cleans 10 Hz GPS files, checks their quality and puts every session on the same pitch scale. It combines physical metrics, such as distance, high-speed running and sprints, with the team’s shape: occupied area, compactness, lines and distances between players. We used real data from a club. The image shows a single anonymous moment.</dd></div><div hidden><dt>Result</dt><dd data-result="gps"></dd></div></dl><button type="button" class="more-btn" aria-expanded="false">Show more</button><ul class="chips"><li class="key">GPS data</li><li>Team shape</li><li>Python</li><li>Streamlit</li></ul><div class="files"><span class="code" data-link="gps" data-label="Code" hidden></span><span class="code report" data-report="gps" hidden></span></div></div></article>
+<article class="big" data-topics="football" data-image="bruno" data-alt="Bruno Fernandes at the 2022 World Cup"><div class="txt"><div class="row"><h3>Bruno Fernandes at the 2022 World Cup</h3></div><p class="from">Individual project, Soccermatics Pro</p>
+<dl class="story"><div><dt>Question</dt><dd>Bruno Fernandes has consistently been one of Europe’s most influential midfielders at club level, but he had never reached the same level for Portugal, until the 2022 World Cup. On paper he was a right winger in a 4-3-3, yet he was arguably the team’s most influential player. What role did he really play?</dd></div><div class="how"><dt>Approach</dt><dd>Three hypotheses, on his position, build-up and pressing, tested with pass networks, heatmaps and possession and pressure analysis. His numbers per 90 minutes are compared with other midfielders and wingers.</dd></div><div hidden><dt>Result</dt><dd data-result="bruno"></dd></div></dl><button type="button" class="more-btn" aria-expanded="false">Show more</button><ul class="chips"><li class="key">World Cup 2022</li><li>StatsBomb</li><li>Python</li><li>mplsoccer</li></ul><div class="files"><span class="code" data-link="bruno" data-label="Code" hidden></span><span class="code report" data-report="bruno" hidden></span></div></div></article>
+<article class="big" data-topics="football ml" data-image="xg" data-alt="Expected Danger model"><div class="txt"><div class="row"><h3>Expected Danger model</h3></div><p class="from">Individual project, Soccermatics Pro</p>
+<dl class="story"><div><dt>Question</dt><dd>Who creates danger in the Premier League, and from where?</dd></div><div class="how"><dt>Approach</dt><dd>Two models built from 311,831 passes in 376 matches of the 2025/26 season. One estimates the chance that a pass leads to a shot within 15 seconds, the other the chance that the shot is a goal. Together, they give every pass a value.</dd></div><div hidden><dt>Result</dt><dd data-result="xg"></dd></div></dl><button type="button" class="more-btn" aria-expanded="false">Show more</button><ul class="chips"><li class="key">Premier League</li><li>Python</li><li>scikit-learn</li><li>Logistic regression</li></ul><div class="files"><span class="code" data-link="xg" data-label="Code" hidden></span><span class="code report" data-report="xg" hidden></span></div></div></article>
+<h3 class="rest">More projects</h3>
+<div class="grid">
+<article class="mini" data-topics="ml" data-image="taxi" data-alt="New York taxi trip duration"><div class="txt"><div class="row"><h3>New York taxi trip duration</h3></div><p class="from">Individual project, ISCAP</p>
+<dl class="story"><div><dt>Question</dt><dd>How long will a taxi trip in New York take, using only what is known at pickup?</dd></div><div class="how"><dt>Approach</dt><dd>I cleaned 1.46 million trips from the Kaggle competition and built distance, direction, time and location features. Then I compared Ridge, Random Forest, XGBoost and a neural network with two simple baselines, using 5-fold cross-validation and a separate test set.</dd></div><div hidden><dt>Result</dt><dd data-result="taxi"></dd></div></dl><button type="button" class="more-btn" aria-expanded="false">Show more</button><ul class="chips"><li class="key">Kaggle</li><li>Python</li><li>Random Forest</li><li>XGBoost</li><li>Neural network</li></ul><div class="files"><span class="code" data-link="taxi" data-label="Code" hidden></span><span class="code report" data-report="taxi" hidden></span></div></div></article>
+<article class="mini" data-topics="ml forecasting" data-image="retail" data-alt="Retail demand forecasting"><div class="txt"><div class="row"><h3>Retail demand forecasting</h3></div><p class="from">Group project, ISCAP</p>
+<dl class="story"><div><dt>Question</dt><dd>Can deep learning beat simpler models at forecasting daily retail sales?</dd></div><div class="how"><dt>Approach</dt><dd>We forecast 28 days of sales for 823 food products from one Texas store in the M5 dataset. Deep learning models (NBEATS, NHITS, MLP and LSTM), TimeGPT and AutoGluon were compared with the best models from our earlier phases, AutoETS and LightGBM. We also tested the effect of prices and calendar variables.</dd></div><div hidden><dt>Result</dt><dd data-result="retail"></dd></div></dl><button type="button" class="more-btn" aria-expanded="false">Show more</button><ul class="chips"><li class="key">M5 dataset</li><li>NeuralForecast</li><li>TimeGPT</li><li>AutoGluon</li></ul><div class="files"><span class="code" data-link="retail" data-label="Code" hidden></span><span class="code report" data-report="retail" hidden></span></div></div></article>
+</div>
+</div></section>
+
+<section id="experience"><div class="side"><h2>Experience and education</h2><p>My work at clubs is confidential, so I only list the role and the tools.</p></div><div class="items">
+<ol class="time">
+<li class="w"><div class="date"><b>Jul 2026 to present</b></div><span class="node"><i class="fa-solid fa-briefcase" role="img" aria-label="Work"></i></span><div class="what"><h3>Intern Data Analyst</h3><p class="from">FC Midtjylland</p><p class="tools">Python, SQL, Power BI, Streamlit, Microsoft Fabric</p></div></li>
+<li class="e"><div class="date"><b>In progress</b></div><span class="node"><i class="fa-solid fa-graduation-cap" role="img" aria-label="Education"></i></span><div class="what"><h3>Master’s in Business Intelligence and Analytics</h3><p class="from">ISCAP, Porto, part-time</p></div></li>
+<li class="e"><div class="date"><b>May to Aug 2026</b></div><span class="node"><i class="fa-solid fa-graduation-cap" role="img" aria-label="Education"></i></span><div class="what"><h3>Soccermatics Pro</h3><p class="from">Twelve Football</p></div></li>
+<li class="w"><div class="date"><b>Jan to Jul 2026</b></div><span class="node"><i class="fa-solid fa-briefcase" role="img" aria-label="Work"></i></span><div class="what"><h3>Intern Data Analyst</h3><p class="from">Kifisia</p><p class="tools">Python, Streamlit, event data</p></div></li>
+<li class="e"><div class="date"><b>Sep to Nov 2025</b></div><span class="node"><i class="fa-solid fa-graduation-cap" role="img" aria-label="Education"></i></span><div class="what"><h3>Deep Learning and AI in Sport</h3><p class="from">Twelve Football</p></div></li>
+<li class="e"><div class="date"><b>2025 to 2026</b></div><span class="node"><i class="fa-solid fa-graduation-cap" role="img" aria-label="Education"></i></span><div class="what"><h3>Master’s in Big Data Applied to Football</h3><p class="from">Sports Data Campus (UCAM)</p><p>Final project: <a href="#projects">Turning raw GPS data into insights</a>.</p></div></li>
+<li class="w"><div class="date"><b>Sep 2023 to Mar 2026</b></div><span class="node"><i class="fa-solid fa-briefcase" role="img" aria-label="Work"></i></span><div class="what"><h3>Data Analyst</h3><p class="from">Lipor</p><p>I automated KPI workflows and data extraction from SAP, which cut manual processing time, and built a time-series forecasting model.</p><p class="tools">SQL, SAP, Nixtla</p></div></li>
+</ol>
+</div></section>
+
+<section id="skills"><div class="side"><h2>Skills and languages</h2></div><div class="items">
+<dl class="skills"><div><dt>Data</dt><dd><p class="tools">Python, SQL</p></dd></div><div><dt>Modelling</dt><dd><p class="tools">Logistic regression, XGBoost, time-series forecasting, cross-validation</p></dd></div><div><dt>Visualisation</dt><dd><p class="tools">Power BI, Streamlit</p></dd></div><div><dt>Football</dt><dd><p class="tools">Event data, tracking data, GPS data</p></dd></div><div><dt>Languages</dt><dd><p class="tools">Portuguese (native), English (fluent)</p></dd></div></dl>
+</div></section>
+
+</main>
+
+<footer id="contact">
+<p class="kick">Contact</p>
+<!-- EDIT: contact title and text -->
+<h2>Let’s talk about football data</h2>
+<p class="say2">If you have a question about one of these projects, or want to exchange ideas on match analysis, send me a message on LinkedIn or by email.</p>
+<div class="btns"><span class="main" data-link="linkedin" data-label="LinkedIn">LinkedIn</span><span data-link="github" data-label="GitHub">GitHub</span><span data-link="email" data-label="Email">Email</span></div>
+<p class="addr">belovmatos@gmail.com</p>
+</footer>
+
+<script>
+{
+// Fill in the text between the quotes. Anything left empty does not show on the page.
+const links={
+  gps:"https://github.com/MarcosMig/Projecto-Master-FPF",
+  bruno:"https://github.com/beloMatos/Soccermatics-Pro/tree/main/Project1_BrunoFernandes",
+  xg:"https://github.com/beloMatos/Soccermatics-Pro/tree/main/Project2_ExpectedDanger",
+  taxi:"",
+  retail:"",
+  linkedin:"https://www.linkedin.com/in/belo-matos-24652320b/",
+  github:"https://github.com/beloMatos",
+  email:"belovmatos@gmail.com"
+};
+// Reports: a web address, or a PDF saved next to this page, such as "gps-report.pdf".
+const reports={
+  gps:"",
+  bruno:"https://github.com/beloMatos/Soccermatics-Pro/blob/main/Project1_BrunoFernandes/Project1-BrunoFernandes.pdf",
+  xg:"",
+  taxi:"",
+  retail:""
+};
+// One sentence per project with the main finding.
+const results={
+  bruno:"A right winger only on paper. He played more inside, joined the build-up late and made the most pressures in the team (62). He also had the most assists per 90 minutes (0.74) of the midfielders and wingers compared, in a small sample.",
+  xg:"Manchester City created the most danger per match (4.95) and Rodri the most per 90 minutes (0.747), but Bukayo Saka was the most dangerous per pass. Pass location helps to predict a shot (AUC 0.77), but says little about a goal (0.55).",
+  gps:"A full match, around 700,000 rows, is processed in about 60 seconds. Staff can then review the physical report and replay the team’s movement in one place. Without ball or opponent data, the tactical reading is limited.",
+  taxi:"XGBoost was the best model, with an average error of about 2.9 minutes in cross-validation and an RMSLE (0.32) 40% below the average-speed baseline. A few anomalous trips (0.4%) raise the average error to about 5 minutes on the raw test set.",
+  retail:"Only just, and only with external variables. NHITS with price and calendar data had the lowest error on total daily sales (RMSSE 0.648), almost level with LightGBM (0.655) and ahead of AutoETS (0.732). Without that data, no deep learning model beat the seasonal baseline (0.851)."
+};
+// Image file names, saved next to this page, such as "xg-map.png".
+// A project with an image shows it on the right. Without one, only the text appears.
+const images={
+  bruno:"bruno-zone-map.png",
+  xg:"expected-danger-map.png",
+  gps:"gps-team-area.png",
+  taxi:"",
+  retail:""
+};
+for(const e of document.querySelectorAll('[data-link]')){
+  const k=e.dataset.link,u=links[k].trim();
+  if(!u)continue;
+  const a=document.createElement('a');
+  a.href=k==='email'?'mailto:'+u:u;
+  a.textContent=e.dataset.label||(e.className==='code'?'Code':u.replace(/^https?:\/\/(www\.)?|\/$/g,''));
+  if(k==='linkedin'||k==='github'||k==='email'){
+    const i=document.createElement('i');
+    i.className=k==='email'?'fa-solid fa-envelope':'fa-brands fa-'+k;i.setAttribute('aria-hidden','true');
+    a.prepend(i);
+  }
+  e.replaceChildren(a);e.hidden=false;
+}
+for(const e of document.querySelectorAll('[data-report]')){
+  const u=reports[e.dataset.report].trim();
+  if(!u)continue;
+  const a=document.createElement('a');
+  a.href=u;a.textContent='Report';
+  e.replaceChildren(a);e.hidden=false;
+}
+for(const e of document.querySelectorAll('[data-result]')){
+  const t=results[e.dataset.result].trim();
+  if(t){e.textContent=t;e.classList.add('set');e.parentElement.hidden=false}
+}
+for(const e of document.querySelectorAll('[data-image]')){
+  const f=images[e.dataset.image].trim();
+  if(!f)continue;
+  const i=new Image();
+  i.src=f;i.alt='Chart from the project: '+e.dataset.alt;i.className='shot';
+  e.classList.add('pic');
+  e.append(i);
+}
+for(const b of document.querySelectorAll('.more-btn'))b.addEventListener('click',()=>{
+  const o=b.closest('article').classList.toggle('open');
+  b.setAttribute('aria-expanded',o);b.textContent=o?'Show less':'Show more';
+});
+const nav=document.querySelector('nav'),seen=new IntersectionObserver(([e])=>nav.classList.toggle('at-top',e.isIntersecting),{rootMargin:'-67px 0px 0px'});
+seen.observe(document.querySelector('h1'));
+const pills=[...document.querySelectorAll('.pills button')],cards=[...document.querySelectorAll('[data-topics]')];
+// With an odd number of compact cards, the last one takes the full width.
+const even=m=>{for(const c of cards)c.classList.remove('wide');if(m.length%2)m[m.length-1].classList.add('wide')};
+even(cards.filter(c=>c.classList.contains('mini')));
+for(const b of pills)b.addEventListener('click',()=>{
+  const t=b.dataset.topic;
+  for(const p of pills)p.setAttribute('aria-pressed',p===b);
+  for(const c of cards){c.hidden=t!=='all'&&!c.dataset.topics.split(' ').includes(t);c.classList.remove('last')}
+  const big=cards.filter(c=>!c.hidden&&!c.classList.contains('mini')),mini=cards.filter(c=>!c.hidden&&c.classList.contains('mini'));
+  document.querySelector('.rest').hidden=!big.length||!mini.length;
+  even(mini);
+  if(!mini.length)big.pop()?.classList.add('last');
+});
+}
+</script>
+</body>
+</html>
